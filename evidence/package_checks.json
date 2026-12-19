@@ -1,0 +1,70 @@
+{
+  "source_function_AST_equivalence": "PASS",
+  "unchanged_functions_and_classes": 23,
+  "real_data_small_migration_test": {
+    "status": "PASS",
+    "fit_records": 128,
+    "query_records": 16,
+    "six_sources_retrained_in_both_implementations": true,
+    "MLP_epochs": 17,
+    "tower_epochs": 25,
+    "arrays_bitwise_equal": {
+      "candidates.npy": [
+        476
+      ],
+      "groups.npy": [
+        16
+      ],
+      "query_rows.npy": [
+        16
+      ],
+      "score_cooc.npy": [
+        16,
+        805
+      ],
+      "score_exact.npy": [
+        16,
+        805
+      ],
+      "score_knn.npy": [
+        16,
+        805
+      ],
+      "score_lr.npy": [
+        16,
+        805
+      ],
+      "score_mlp.npy": [
+        16,
+        805
+      ],
+      "score_tower.npy": [
+        16,
+        805
+      ],
+      "weights.npy": [
+        476
+      ],
+      "X.npy": [
+        476,
+        27
+      ],
+      "y.npy": [
+        476
+      ]
+    }
+  },
+  "saved_historical_model_with_historical_full_candidate_features": {
+    "status": "PASS",
+    "csv_rows": 6753,
+    "csv_sha256": "65332966cb8fc8d48d3b2eedc403c8d16bf537a34a75addc7d38d336a4c63abf",
+    "limitation": "Uses historical saved formal features; not a new full-pipeline retraining."
+  },
+  "packaged_full_27012_record_retraining": "NOT TESTED",
+  "historical_full_independent_retraining": "See historical_acceptance.json; performed before packaging.",
+  "syntax_compile": "PASS",
+  "original_source_hashes_unchanged": "PASS",
+  "no_raw_patient_data_or_final_predictions_in_package": true,
+  "relocated_standalone_data_and_metric_check": "PASS",
+  "restored_csv_independent_check": "PASS"
+}

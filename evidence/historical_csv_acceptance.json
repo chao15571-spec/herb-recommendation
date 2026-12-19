@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "file": "[original-project]\\stage11_ranking_candidates\\submission_v10_rank_fusion.csv",
+      "status": "PASS",
+      "rows": 6753,
+      "sha256": "ec4e2fa5c99600e951b14c45404aa151a9cfe4df8e8888979af8a687b48ac3d5",
+      "header": "user_id,item_ids",
+      "exact_id_order": true,
+      "five_distinct_valid_original_herb_ids": true,
+      "missing_or_extra_index_columns": false,
+      "independent_full_run2_csv_bytes_equal": true
+    },
+    {
+      "file": "[original-project]\\stage11_ranking_candidates\\submission_v10_classifier.csv",
+      "status": "PASS",
+      "rows": 6753,
+      "sha256": "65332966cb8fc8d48d3b2eedc403c8d16bf537a34a75addc7d38d336a4c63abf",
+      "header": "user_id,item_ids",
+      "exact_id_order": true,
+      "five_distinct_valid_original_herb_ids": true,
+      "missing_or_extra_index_columns": false,
+      "independent_full_run2_csv_bytes_equal": true
+    }
+  ],
+  "history": {
+    "status": "PASS",
+    "protected_files": 593,
+    "changed_added_or_missing": 0
+  }
+}

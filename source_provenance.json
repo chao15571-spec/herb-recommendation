@@ -1,0 +1,50 @@
+{
+  "stage01_quick_baseline/run.py": {
+    "sha256": "8e7a1eccb8bace7f2ca6596d51574b7d7236189ef1078238fb6403e3876bcb2a",
+    "functions": [
+      "load",
+      "rank",
+      "norm_scores",
+      "knn_fit"
+    ]
+  },
+  "stage02_moderate_optimization/experiment.py": {
+    "sha256": "f61a2ca3e2d31d351d3fc7328048e5c4ab532a9dbf37f4c5dc664ba62907908d",
+    "functions": [
+      "weighted_labels",
+      "cooc",
+      "knn",
+      "logistic"
+    ]
+  },
+  "stage05_feature_enhancement/experiment.py": {
+    "sha256": "0318ade373c5d5b27b711361c183cd4b23f8deb6d85fe4cc4a06a3f7f0ed37aa",
+    "functions": [
+      "Model",
+      "infer",
+      "load_predict",
+      "train",
+      "signatures",
+      "groups"
+    ]
+  },
+  "stage07_semantic_recommendation/train.py": {
+    "sha256": "7b538c89f7a36283cf865d168e62c9528211561ad674aba4bd4e1350e30689c9",
+    "functions": [
+      "Model",
+      "infer",
+      "fit",
+      "loaded"
+    ]
+  },
+  "stage10_learning_to_rank/pipeline.py": {
+    "sha256": "6e7b07f988d1f1f9d24c79ff9d0c7bcbdc51bbf56b7d9146f3219f2ce8b97ebb",
+    "functions": [
+      "save",
+      "bundle",
+      "arrays",
+      "metrics",
+      "grouped"
+    ]
+  }
+}

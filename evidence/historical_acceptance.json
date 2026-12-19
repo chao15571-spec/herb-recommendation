@@ -1,0 +1,37 @@
+{
+  "OOF_sources_and_label_ownership": "PASS",
+  "full_27_features_recomputed_from_corresponding_fit_patients": "PASS",
+  "no_patient_or_true_prescription_size_in_prediction_features": "PASS",
+  "no_truth_injection": "PASS",
+  "all_patient_groups_retained": "PASS",
+  "whole_pipeline_independent_refit": "PASS",
+  "two_separate_python_processes": true,
+  "basic_model_fits_per_pass": 24,
+  "total_basic_model_fits": 48,
+  "shared_learned_OOF_or_full_source_cache_between_passes": false,
+  "shared_fixed_cache": "Only official fixed BGE name embeddings; no fitted patient model or learned statistics reused between passes.",
+  "OOF_queries_per_pass": 27012,
+  "test_queries_per_pass": 6753,
+  "V3_original_submission_restored": "PASS",
+  "models": [
+    {
+      "candidate": "rank_fusion",
+      "model_reload": "PASS",
+      "whole_OOF_and_full_source_independent_refit": "PASS",
+      "all_candidate_scores_bitwise_equal": true,
+      "all_top5_predictions_bitwise_equal": true
+    },
+    {
+      "candidate": "classifier",
+      "model_reload": "PASS",
+      "whole_OOF_and_full_source_independent_refit": "PASS",
+      "all_candidate_scores_bitwise_equal": true,
+      "all_top5_predictions_bitwise_equal": true
+    }
+  ],
+  "history": {
+    "status": "PASS",
+    "protected_files": 593,
+    "changed_added_or_missing": 0
+  }
+}
