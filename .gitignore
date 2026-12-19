@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+outputs*/
+data/*
+!data/README.md
+*.pt
+*.safetensors
+*.log
